@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T14:46:58.460Z",
+  "generatedAt": "2026-12-04T22:30:20.386Z",
   "branches": [
     {
       "id": "c",
@@ -9,7 +9,7 @@
       "term": "legado-branch-c",
       "pinned": true,
       "note": "站长开发。",
-      "stars": 236,
+      "stars": 237,
       "sourceUpdatedAt": "2026-12-01T03:35:18Z",
       "githubArchived": false,
       "release": {
@@ -44,7 +44,7 @@
           "name": "CCSSNE/legado",
           "repo": "CCSSNE/legado",
           "url": "https://github.com/CCSSNE/legado",
-          "stars": 84,
+          "stars": 85,
           "updatedAt": "2026-08-11T01:49:32Z"
         }
       ],
@@ -53,7 +53,7 @@
         "tag": "3.26.04271714"
       },
       "manualAbandoned": "上游仓库已删除，作者停止维护",
-      "stars": 47343,
+      "stars": 47346,
       "sourceUpdatedAt": "2026-05-27T08:41:54Z",
       "githubArchived": false,
       "release": {
@@ -85,8 +85,8 @@
       "tag": "md3",
       "repo": "HapeLee/legado-with-MD3",
       "term": "legado-branch-md3",
-      "stars": 7512,
-      "sourceUpdatedAt": "2026-12-03T17:27:07Z",
+      "stars": 7525,
+      "sourceUpdatedAt": "2026-12-04T16:43:28Z",
       "githubArchived": false,
       "release": {
         "name": "Release 3.26.33",
@@ -148,7 +148,7 @@
       "tag": "plus",
       "repo": "Luoyacheng/legado-E",
       "term": "legado-branch-sigma",
-      "stars": 3232,
+      "stars": 3235,
       "sourceUpdatedAt": "2026-08-01T05:19:41Z",
       "githubArchived": false,
       "release": {
@@ -204,7 +204,7 @@
       "tag": "beta",
       "repo": "LegadoTeam/legado",
       "term": "legado-branch-main",
-      "stars": 2123,
+      "stars": 2125,
       "sourceUpdatedAt": "2026-11-23T15:07:01Z",
       "githubArchived": false,
       "release": {
@@ -387,7 +387,7 @@
       "tag": "r",
       "repo": "refgd/legado",
       "term": "legado-branch-r",
-      "stars": 345,
+      "stars": 346,
       "sourceUpdatedAt": "2026-06-21T19:49:22Z",
       "githubArchived": false,
       "release": {
@@ -497,56 +497,56 @@
       "repo": "yzfly/LightRead",
       "term": "legado-branch-lightread",
       "note": "独立多平台应用，开源本地优先电子书阅读器，发布 Linux / macOS / Windows / 安卓安装包。",
-      "stars": 172,
-      "sourceUpdatedAt": "2026-11-29T13:46:12Z",
+      "stars": 173,
+      "sourceUpdatedAt": "2026-12-04T20:33:35Z",
       "githubArchived": false,
       "release": {
-        "name": "v2.12.0",
-        "tagName": "v2.12.0",
+        "name": "v2.13.0",
+        "tagName": "v2.13.0",
         "prerelease": false,
-        "publishedAt": "2026-11-28T07:54:04Z",
-        "createdAt": "2026-11-28T07:11:26Z",
-        "body": "- EPUB 阅读设置新增「书写方向」。阅读日文竖排书时，选择「横排」即可横向阅读，也可以切回「原书」。切换时保留阅读位置。（#27）\n- 修复 Windows 上 EPUB 连续滚动模式的左右页边距。调整设置后，居中的阅读栏会随之变宽或变窄。（#26）\n- 新增原生 Windows ARM64 安装包。ARM 电脑可下载文件名含 arm64 的安装包，Intel 和 AMD 电脑继续使用 x64 包。应用内更新会选择对应架构。\n\n已在 Windows 上验证页边距调整，并在 Windows 11 ARM64 上完成原生安装和启动验证。\n",
+        "publishedAt": "2026-12-04T20:53:10Z",
+        "createdAt": "2026-12-04T20:33:33Z",
+        "body": "新增\n- 多端同步可以「打开时下载」（#31）：连接 WebDAV 网盘并开启「同步书籍文件」后，可在「下载方式」里选择。书架先显示网盘里全部的书（带云朵标记），阅读进度、划线和书单照常同步；点开哪本才下载哪本，下载时显示进度，失败可以重试，下载后可离线阅读。每台设备各自选择：新安装默认「打开时下载」，升级前已连接网盘的设备保持原来的「全部下载」。\n\n改进\n- 翻页模式的翻页动画更顺：滑动交给显卡合成，不再被翻页后的计算打断。\n- 竖排书切换为横排后，左右方向键、左右点按与鼠标滚轮按横排的阅读方向翻页；向下翻页、空格和自动翻页在从右往左翻的书里始终是下一页。\n\n修复\n- 「双语对照」开关改为每台设备各自保存，不再随设置同步到其他设备。\n\n说明\n- 还没下载的书不包含在整库备份里；发送到设备、转换为 EPUB、上传到书库前需要先打开一次完成下载。\n- 下载中点「取消」只是不进入阅读页，已开始的下载会在后台完成。\n\n验证\n- 同步、阅读与翻页的自动化测试全部通过，包括两台设备经 WebDAV 同步、打开时下载、断网后重新打开；各种格式的测试书逐本导入并打开；读者反馈回归测试通过。\n\n",
         "assets": [
           {
-            "name": "LightRead-2.12.0-1.x86_64.rpm",
-            "size": 32962862,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.12.0/LightRead-2.12.0-1.x86_64.rpm"
+            "name": "LightRead-2.13.0-1.x86_64.rpm",
+            "size": 32970333,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.13.0/LightRead-2.13.0-1.x86_64.rpm"
           },
           {
-            "name": "LightRead_2.12.0_aarch64.dmg",
-            "size": 29617815,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.12.0/LightRead_2.12.0_aarch64.dmg"
+            "name": "LightRead_2.13.0_aarch64.dmg",
+            "size": 29622886,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.13.0/LightRead_2.13.0_aarch64.dmg"
           },
           {
-            "name": "LightRead_2.12.0_amd64.AppImage",
-            "size": 108714488,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.12.0/LightRead_2.12.0_amd64.AppImage"
+            "name": "LightRead_2.13.0_amd64.AppImage",
+            "size": 108734968,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.13.0/LightRead_2.13.0_amd64.AppImage"
           },
           {
-            "name": "LightRead_2.12.0_amd64.deb",
-            "size": 32963542,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.12.0/LightRead_2.12.0_amd64.deb"
+            "name": "LightRead_2.13.0_amd64.deb",
+            "size": 32970652,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.13.0/LightRead_2.13.0_amd64.deb"
           },
           {
-            "name": "LightRead_2.12.0_arm64-installer.exe",
-            "size": 21244738,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.12.0/LightRead_2.12.0_arm64-installer.exe"
+            "name": "LightRead_2.13.0_arm64-installer.exe",
+            "size": 21247230,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.13.0/LightRead_2.13.0_arm64-installer.exe"
           },
           {
-            "name": "LightRead_2.12.0_x64-setup.exe",
-            "size": 22763102,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.12.0/LightRead_2.12.0_x64-setup.exe"
+            "name": "LightRead_2.13.0_x64-setup.exe",
+            "size": 22766596,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.13.0/LightRead_2.13.0_x64-setup.exe"
           },
           {
-            "name": "LightRead_2.12.0_x64.dmg",
-            "size": 31971477,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.12.0/LightRead_2.12.0_x64.dmg"
+            "name": "LightRead_2.13.0_x64.dmg",
+            "size": 31966422,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.13.0/LightRead_2.13.0_x64.dmg"
           },
           {
             "name": "SHA256SUMS",
             "size": 673,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.12.0/SHA256SUMS"
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.13.0/SHA256SUMS"
           }
         ]
       },
@@ -1150,30 +1150,30 @@
       "upstreamUrl": "https://gitee.com/lyj09x/legado",
       "note": "墨水屏（E-ink）优化分支，分叉自 Sigma（legado-E）；源码与 APK 发布自 Gitee，GitHub 镜像 `legado-backup/eink` 作备份。",
       "stars": 8,
-      "sourceUpdatedAt": "2026-12-04T17:12:10+08:00",
+      "sourceUpdatedAt": "2026-12-05T00:50:10+08:00",
       "githubArchived": false,
       "release": {
-        "name": "legado_app_3.26.120416_opt_dp",
-        "tagName": "legado_app_3.26.120416_opt_dp",
+        "name": "阅读_E-ink_3.26.120416",
+        "tagName": "阅读_E-ink_3.26.120416",
         "prerelease": false,
-        "publishedAt": "2026-12-04T17:12:10+08:00",
-        "createdAt": "2026-12-04T17:12:10+08:00",
-        "body": "测试",
+        "publishedAt": "2026-12-05T00:50:10+08:00",
+        "createdAt": "2026-12-05T00:50:10+08:00",
+        "body": "- 已新增微读搜索\r\n- 已新增提交想法\r\n- 已新增双端同步\r\n- 长按Ⓟ更换气泡\r\n- 增微读想法评论\r\n- 增微读正文插图\r\n- 恢复底部导航栏\r\n- 主标题长按即可\r\n- 已重构微信读书\r\n- 点击首页进度环\r\n- 已新增隐私模式\r\n- 可搜索输入密码\r\n- 当前时间为密码\r\n- 如19:16就是1916\r\n- 已大量精简优化\r\n- 已压缩应用体积",
         "assets": [
           {
-            "name": "legado_app_3.26.120416_opt_dp.apk",
+            "name": "阅读_E-ink_3.26.120416.apk",
             "size": 8153368,
-            "browserDownloadUrl": "https://gitee.com/lyj09x/legado/releases/download/legado_app_3.26.120416_opt_dp/legado_app_3.26.120416_opt_dp.apk"
+            "browserDownloadUrl": "https://gitee.com/lyj09x/legado/releases/download/%E9%98%85%E8%AF%BB_E-ink_3.26.120416/%E9%98%85%E8%AF%BB_E-ink_3.26.120416.apk"
           },
           {
-            "name": "legado_app_3.26.120416_opt_dp.zip",
+            "name": "阅读_E-ink_3.26.120416.zip",
             "size": null,
-            "browserDownloadUrl": "https://gitee.com/lyj09x/legado/archive/refs/tags/legado_app_3.26.120416_opt_dp.zip"
+            "browserDownloadUrl": "https://gitee.com/lyj09x/legado/archive/refs/tags/%E9%98%85%E8%AF%BB_E-ink_3.26.120416.zip"
           },
           {
-            "name": "legado_app_3.26.120416_opt_dp.tar.gz",
+            "name": "阅读_E-ink_3.26.120416.tar.gz",
             "size": null,
-            "browserDownloadUrl": "https://gitee.com/lyj09x/legado/archive/refs/tags/legado_app_3.26.120416_opt_dp.tar.gz"
+            "browserDownloadUrl": "https://gitee.com/lyj09x/legado/archive/refs/tags/%E9%98%85%E8%AF%BB_E-ink_3.26.120416.tar.gz"
           }
         ]
       },
