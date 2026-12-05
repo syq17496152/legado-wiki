@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T04:20:01.059Z",
+  "generatedAt": "2026-12-05T14:19:17.894Z",
   "branches": [
     {
       "id": "c",
@@ -53,7 +53,7 @@
         "tag": "3.26.04271714"
       },
       "manualAbandoned": "上游仓库已删除，作者停止维护",
-      "stars": 47347,
+      "stars": 47350,
       "sourceUpdatedAt": "2026-05-27T08:41:54Z",
       "githubArchived": false,
       "release": {
@@ -85,7 +85,7 @@
       "tag": "md3",
       "repo": "HapeLee/legado-with-MD3",
       "term": "legado-branch-md3",
-      "stars": 7527,
+      "stars": 7536,
       "sourceUpdatedAt": "2026-12-04T16:43:28Z",
       "githubArchived": false,
       "release": {
@@ -148,7 +148,7 @@
       "tag": "plus",
       "repo": "Luoyacheng/legado-E",
       "term": "legado-branch-sigma",
-      "stars": 3237,
+      "stars": 3239,
       "sourceUpdatedAt": "2026-08-01T05:19:41Z",
       "githubArchived": false,
       "release": {
@@ -176,7 +176,7 @@
       "tag": "harmony",
       "repo": "mgz0227/legado-Harmony",
       "term": "legado-branch-harmony",
-      "stars": 2270,
+      "stars": 2272,
       "sourceUpdatedAt": "2026-10-26T09:57:47Z",
       "githubArchived": false,
       "release": {
@@ -204,7 +204,7 @@
       "tag": "beta",
       "repo": "LegadoTeam/legado",
       "term": "legado-branch-main",
-      "stars": 2126,
+      "stars": 2132,
       "sourceUpdatedAt": "2026-11-23T15:07:01Z",
       "githubArchived": false,
       "release": {
@@ -247,7 +247,7 @@
       "tag": "archive",
       "repo": "Rimchars/legado",
       "term": "legado-branch-archive",
-      "stars": 711,
+      "stars": 710,
       "sourceUpdatedAt": "2026-09-24T15:32:04Z",
       "githubArchived": false,
       "release": {
@@ -281,7 +281,7 @@
       "repo": "Suml-1/Legado_Max",
       "term": "legado-branch-max-sum",
       "note": "独立发版，目前 MAX 家族最活跃的版本。",
-      "stars": 457,
+      "stars": 458,
       "sourceUpdatedAt": "2026-12-04T14:23:16Z",
       "githubArchived": false,
       "release": {
@@ -354,26 +354,26 @@
       "tag": "shutiao",
       "repo": "huajideshutiao/legado",
       "term": "legado-branch-shutiao",
-      "stars": 370,
-      "sourceUpdatedAt": "2026-12-02T19:52:54Z",
+      "stars": 371,
+      "sourceUpdatedAt": "2026-12-05T08:33:43Z",
       "githubArchived": false,
       "release": {
         "name": "multiplatform-test",
         "tagName": "multiplatform-test",
         "prerelease": true,
-        "publishedAt": "2026-12-02T19:01:34Z",
-        "createdAt": "2026-12-02T18:48:37Z",
+        "publishedAt": "2026-12-05T08:33:44Z",
+        "createdAt": "2026-12-05T07:53:55Z",
         "body": "多平台测试包（未签名，供侧载/自签验证）：\r\n\r\n- **鸿蒙**: arm64-v8a，未签名，hdc install 安装需关闭签名校验或用 hap-sign-tool 自签\r\n- **iOS**: SideStore/AltStore 自签侧载\r\n\r\n⚠️ 均为未签名产物，仅供多平台功能测试。",
         "assets": [
           {
-            "name": "legado-3.26.120302-unsigned.hap",
-            "size": 24987115,
-            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/multiplatform-test/legado-3.26.120302-unsigned.hap"
+            "name": "legado-3.26.120515-unsigned.hap",
+            "size": 25006246,
+            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/multiplatform-test/legado-3.26.120515-unsigned.hap"
           },
           {
-            "name": "legado-3.26.12030250-ios-unsigned.ipa",
-            "size": 37749833,
-            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/multiplatform-test/legado-3.26.12030250-ios-unsigned.ipa"
+            "name": "legado-3.26.12051615-ios-unsigned.ipa",
+            "size": 37772902,
+            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/multiplatform-test/legado-3.26.12051615-ios-unsigned.ipa"
           }
         ]
       },
@@ -415,7 +415,7 @@
       "tag": "ng",
       "repo": "joestar817/legado_NG",
       "term": "legado-branch-ng",
-      "stars": 269,
+      "stars": 270,
       "sourceUpdatedAt": "2026-12-01T02:39:48Z",
       "githubArchived": false,
       "release": {
@@ -497,7 +497,7 @@
       "repo": "yzfly/LightRead",
       "term": "legado-branch-lightread",
       "note": "独立多平台应用，开源本地优先电子书阅读器，发布 Linux / macOS / Windows / 安卓安装包。",
-      "stars": 174,
+      "stars": 175,
       "sourceUpdatedAt": "2026-12-04T20:33:35Z",
       "githubArchived": false,
       "release": {
@@ -903,7 +903,7 @@
       "repo": "Mupceet/EssentialReader",
       "term": "legado-branch-moben",
       "note": "MD3 下游，墨水屏增强发行版：轻量单界面墨水屏模式 + MD3 完整模式双模式。",
-      "stars": 41,
+      "stars": 40,
       "sourceUpdatedAt": "2026-11-27T03:08:23Z",
       "githubArchived": false,
       "release": {
