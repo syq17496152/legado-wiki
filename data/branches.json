@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T03:55:52.934Z",
+  "generatedAt": "2026-12-06T13:25:22.928Z",
   "branches": [
     {
       "id": "c",
@@ -9,7 +9,7 @@
       "term": "legado-branch-c",
       "pinned": true,
       "note": "站长开发。",
-      "stars": 237,
+      "stars": 238,
       "sourceUpdatedAt": "2026-12-01T03:35:18Z",
       "githubArchived": false,
       "release": {
@@ -53,7 +53,7 @@
         "tag": "3.26.04271714"
       },
       "manualAbandoned": "上游仓库已删除，作者停止维护",
-      "stars": 47355,
+      "stars": 47357,
       "sourceUpdatedAt": "2026-05-27T08:41:54Z",
       "githubArchived": false,
       "release": {
@@ -85,7 +85,7 @@
       "tag": "md3",
       "repo": "HapeLee/legado-with-MD3",
       "term": "legado-branch-md3",
-      "stars": 7547,
+      "stars": 7557,
       "sourceUpdatedAt": "2026-12-05T18:55:07Z",
       "githubArchived": false,
       "release": {
@@ -204,7 +204,7 @@
       "tag": "beta",
       "repo": "LegadoTeam/legado",
       "term": "legado-branch-main",
-      "stars": 2138,
+      "stars": 2141,
       "sourceUpdatedAt": "2026-11-23T15:07:01Z",
       "githubArchived": false,
       "release": {
@@ -281,7 +281,7 @@
       "repo": "Suml-1/Legado_Max",
       "term": "legado-branch-max-sum",
       "note": "独立发版，目前 MAX 家族最活跃的版本。",
-      "stars": 460,
+      "stars": 464,
       "sourceUpdatedAt": "2026-12-05T15:17:28Z",
       "githubArchived": false,
       "release": {
@@ -354,7 +354,7 @@
       "tag": "shutiao",
       "repo": "huajideshutiao/legado",
       "term": "legado-branch-shutiao",
-      "stars": 372,
+      "stars": 373,
       "sourceUpdatedAt": "2026-12-05T08:33:43Z",
       "githubArchived": false,
       "release": {
@@ -415,7 +415,7 @@
       "tag": "ng",
       "repo": "joestar817/legado_NG",
       "term": "legado-branch-ng",
-      "stars": 270,
+      "stars": 272,
       "sourceUpdatedAt": "2026-12-01T02:39:48Z",
       "githubArchived": false,
       "release": {
@@ -560,7 +560,7 @@
       "tag": "t",
       "repo": "skybbk1001/legadoT",
       "term": "legado-branch-t",
-      "stars": 160,
+      "stars": 161,
       "sourceUpdatedAt": "2026-12-03T18:26:21Z",
       "githubArchived": false,
       "release": {
@@ -746,7 +746,7 @@
       "repo": "GEd520/legados",
       "term": "legado-branch-max-cichen",
       "note": "独立仓库，有自己的 APK 发布。",
-      "stars": 102,
+      "stars": 104,
       "sourceUpdatedAt": "2026-11-23T10:47:55Z",
       "githubArchived": false,
       "release": {
@@ -1110,35 +1110,6 @@
       "forkOf": null
     },
     {
-      "id": "xuanjuan",
-      "name": "玄卷",
-      "tag": "xuanjuan",
-      "repo": "24257/novel-helper",
-      "term": "legado-branch-xuanjuan",
-      "note": "基于 Legado 定制的网文小助手。",
-      "stars": 9,
-      "sourceUpdatedAt": "2026-09-30T15:22:43Z",
-      "githubArchived": false,
-      "release": {
-        "name": "玄卷 v0.1.9",
-        "tagName": "v0.1.9",
-        "prerelease": false,
-        "publishedAt": "2026-09-30T15:34:41Z",
-        "createdAt": "2026-09-30T15:22:34Z",
-        "body": "**Full Changelog**: https://github.com/24257/novel-helper/compare/v0.1.8...v0.1.9",
-        "assets": [
-          {
-            "name": "novel-helper.apk",
-            "size": 134077162,
-            "browserDownloadUrl": "https://github.com/24257/novel-helper/releases/download/v0.1.9/novel-helper.apk"
-          }
-        ]
-      },
-      "errors": [],
-      "fork": false,
-      "forkOf": null
-    },
-    {
       "id": "eink",
       "name": "阅读E-ink",
       "tag": "eink",
@@ -1149,7 +1120,7 @@
       "gitee": "lyj09x/legado",
       "upstreamUrl": "https://gitee.com/lyj09x/legado",
       "note": "墨水屏（E-ink）优化分支，分叉自 Sigma（legado-E）；源码与 APK 发布自 Gitee，GitHub 镜像 `legado-backup/eink` 作备份。",
-      "stars": 8,
+      "stars": 9,
       "sourceUpdatedAt": "2026-12-05T11:21:15+08:00",
       "githubArchived": false,
       "release": {
@@ -1178,6 +1149,35 @@
         ]
       },
       "errors": []
+    },
+    {
+      "id": "xuanjuan",
+      "name": "玄卷",
+      "tag": "xuanjuan",
+      "repo": "24257/novel-helper",
+      "term": "legado-branch-xuanjuan",
+      "note": "基于 Legado 定制的网文小助手。",
+      "stars": 9,
+      "sourceUpdatedAt": "2026-09-30T15:22:43Z",
+      "githubArchived": false,
+      "release": {
+        "name": "玄卷 v0.1.9",
+        "tagName": "v0.1.9",
+        "prerelease": false,
+        "publishedAt": "2026-09-30T15:34:41Z",
+        "createdAt": "2026-09-30T15:22:34Z",
+        "body": "**Full Changelog**: https://github.com/24257/novel-helper/compare/v0.1.8...v0.1.9",
+        "assets": [
+          {
+            "name": "novel-helper.apk",
+            "size": 134077162,
+            "browserDownloadUrl": "https://github.com/24257/novel-helper/releases/download/v0.1.9/novel-helper.apk"
+          }
+        ]
+      },
+      "errors": [],
+      "fork": false,
+      "forkOf": null
     },
     {
       "id": "iyuedu",
