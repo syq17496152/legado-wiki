@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T16:40:18.010Z",
+  "generatedAt": "2026-12-09T02:34:58.878Z",
   "branches": [
     {
       "id": "c",
@@ -9,7 +9,7 @@
       "term": "legado-branch-c",
       "pinned": true,
       "note": "站长开发。",
-      "stars": 238,
+      "stars": 239,
       "sourceUpdatedAt": "2026-12-01T03:35:18Z",
       "githubArchived": false,
       "release": {
@@ -44,7 +44,7 @@
           "name": "CCSSNE/legado",
           "repo": "CCSSNE/legado",
           "url": "https://github.com/CCSSNE/legado",
-          "stars": 88,
+          "stars": 89,
           "updatedAt": "2026-08-11T01:49:32Z"
         }
       ],
@@ -53,7 +53,7 @@
         "tag": "3.26.04271714"
       },
       "manualAbandoned": "上游仓库已删除，作者停止维护",
-      "stars": 47365,
+      "stars": 47370,
       "sourceUpdatedAt": "2026-05-27T08:41:54Z",
       "githubArchived": false,
       "release": {
@@ -85,7 +85,7 @@
       "tag": "md3",
       "repo": "HapeLee/legado-with-MD3",
       "term": "legado-branch-md3",
-      "stars": 7608,
+      "stars": 7616,
       "sourceUpdatedAt": "2026-12-08T15:24:54Z",
       "githubArchived": false,
       "release": {
@@ -148,7 +148,7 @@
       "tag": "plus",
       "repo": "Luoyacheng/legado-E",
       "term": "legado-branch-sigma",
-      "stars": 3251,
+      "stars": 3253,
       "sourceUpdatedAt": "2026-08-01T05:19:41Z",
       "githubArchived": false,
       "release": {
@@ -204,7 +204,7 @@
       "tag": "beta",
       "repo": "LegadoTeam/legado",
       "term": "legado-branch-main",
-      "stars": 2173,
+      "stars": 2176,
       "sourceUpdatedAt": "2026-11-23T15:07:01Z",
       "githubArchived": false,
       "release": {
@@ -415,7 +415,7 @@
       "tag": "ng",
       "repo": "joestar817/legado_NG",
       "term": "legado-branch-ng",
-      "stars": 275,
+      "stars": 276,
       "sourceUpdatedAt": "2026-12-01T02:39:48Z",
       "githubArchived": false,
       "release": {
@@ -785,7 +785,7 @@
       "repo": "nexhub-app/Nexhub",
       "term": "legado-branch-nexhub",
       "note": "独立多平台应用，动漫 / 漫画 / 小说 / 影视聚合，发布安卓 / Linux / macOS / Windows 安装包。",
-      "stars": 94,
+      "stars": 95,
       "sourceUpdatedAt": "2026-12-06T01:33:16Z",
       "githubArchived": false,
       "release": {
@@ -1121,30 +1121,30 @@
       "upstreamUrl": "https://gitee.com/lyj09x/legado",
       "note": "墨水屏（E-ink）优化分支，分叉自 Sigma（legado-E）；源码与 APK 发布自 Gitee，GitHub 镜像 `legado-backup/eink` 作备份。",
       "stars": 9,
-      "sourceUpdatedAt": "2026-12-09T00:27:21+08:00",
+      "sourceUpdatedAt": "2026-12-09T00:55:24+08:00",
       "githubArchived": false,
       "release": {
-        "name": "阅读_E-ink_3.26.120823",
-        "tagName": "阅读_E-ink_3.26.120823",
+        "name": "阅读_E-ink_3.26.120901",
+        "tagName": "阅读_E-ink_3.26.120901",
         "prerelease": false,
-        "publishedAt": "2026-12-09T00:27:21+08:00",
-        "createdAt": "2026-12-09T00:27:21+08:00",
+        "publishedAt": "2026-12-09T00:55:24+08:00",
+        "createdAt": "2026-12-09T00:55:24+08:00",
         "body": "- 已重构漫画逻辑\r\n- 重构左右和滚动\r\n- 漫画加点击区域",
         "assets": [
           {
-            "name": "阅读_E-ink_3.26.120823.apk",
+            "name": "阅读_E-ink_3.26.120901.apk",
             "size": 8169808,
-            "browserDownloadUrl": "https://gitee.com/lyj09x/legado/releases/download/%E9%98%85%E8%AF%BB_E-ink_3.26.120823/%E9%98%85%E8%AF%BB_E-ink_3.26.120823.apk"
+            "browserDownloadUrl": "https://gitee.com/lyj09x/legado/releases/download/%E9%98%85%E8%AF%BB_E-ink_3.26.120901/%E9%98%85%E8%AF%BB_E-ink_3.26.120901.apk"
           },
           {
-            "name": "阅读_E-ink_3.26.120823.zip",
+            "name": "阅读_E-ink_3.26.120901.zip",
             "size": null,
-            "browserDownloadUrl": "https://gitee.com/lyj09x/legado/archive/refs/tags/%E9%98%85%E8%AF%BB_E-ink_3.26.120823.zip"
+            "browserDownloadUrl": "https://gitee.com/lyj09x/legado/archive/refs/tags/%E9%98%85%E8%AF%BB_E-ink_3.26.120901.zip"
           },
           {
-            "name": "阅读_E-ink_3.26.120823.tar.gz",
+            "name": "阅读_E-ink_3.26.120901.tar.gz",
             "size": null,
-            "browserDownloadUrl": "https://gitee.com/lyj09x/legado/archive/refs/tags/%E9%98%85%E8%AF%BB_E-ink_3.26.120823.tar.gz"
+            "browserDownloadUrl": "https://gitee.com/lyj09x/legado/archive/refs/tags/%E9%98%85%E8%AF%BB_E-ink_3.26.120901.tar.gz"
           }
         ]
       },
