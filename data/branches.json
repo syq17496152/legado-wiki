@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T16:45:56.571Z",
+  "generatedAt": "2026-12-16T08:02:24.551Z",
   "branches": [
     {
       "id": "c",
@@ -53,7 +53,7 @@
         "tag": "3.26.04271714"
       },
       "manualAbandoned": "上游仓库已删除，作者停止维护",
-      "stars": 47407,
+      "stars": 47405,
       "sourceUpdatedAt": "2026-05-27T08:41:54Z",
       "githubArchived": false,
       "release": {
@@ -85,7 +85,7 @@
       "tag": "md3",
       "repo": "HapeLee/legado-with-MD3",
       "term": "legado-branch-md3",
-      "stars": 7730,
+      "stars": 7741,
       "sourceUpdatedAt": "2026-12-14T16:00:29Z",
       "githubArchived": false,
       "release": {
@@ -148,7 +148,7 @@
       "tag": "plus",
       "repo": "Luoyacheng/legado-E",
       "term": "legado-branch-sigma",
-      "stars": 3291,
+      "stars": 3292,
       "sourceUpdatedAt": "2026-08-01T05:19:41Z",
       "githubArchived": false,
       "release": {
@@ -176,7 +176,7 @@
       "tag": "harmony",
       "repo": "mgz0227/legado-Harmony",
       "term": "legado-branch-harmony",
-      "stars": 2279,
+      "stars": 2283,
       "sourceUpdatedAt": "2026-10-26T09:57:47Z",
       "githubArchived": false,
       "release": {
@@ -204,7 +204,7 @@
       "tag": "beta",
       "repo": "LegadoTeam/legado",
       "term": "legado-branch-main",
-      "stars": 2236,
+      "stars": 2249,
       "sourceUpdatedAt": "2026-12-14T15:05:47Z",
       "githubArchived": false,
       "release": {
@@ -354,7 +354,7 @@
       "tag": "shutiao",
       "repo": "huajideshutiao/legado",
       "term": "legado-branch-shutiao",
-      "stars": 390,
+      "stars": 391,
       "sourceUpdatedAt": "2026-12-11T11:21:36Z",
       "githubArchived": false,
       "release": {
@@ -497,7 +497,7 @@
       "repo": "yzfly/LightRead",
       "term": "legado-branch-lightread",
       "note": "独立多平台应用，开源本地优先电子书阅读器，发布 Linux / macOS / Windows / 安卓安装包。",
-      "stars": 213,
+      "stars": 214,
       "sourceUpdatedAt": "2026-12-12T19:44:36Z",
       "githubArchived": false,
       "release": {
@@ -746,7 +746,7 @@
       "repo": "GEd520/legados",
       "term": "legado-branch-max-cichen",
       "note": "独立仓库，有自己的 APK 发布。",
-      "stars": 108,
+      "stars": 107,
       "sourceUpdatedAt": "2026-11-23T10:47:55Z",
       "githubArchived": false,
       "release": {
@@ -874,7 +874,7 @@
       "repo": "DaLongZhuaZi/manxia",
       "term": "legado-branch-manxia",
       "note": "阅读原版重构，鸿蒙 Next 版。",
-      "stars": 64,
+      "stars": 65,
       "sourceUpdatedAt": "2026-11-25T14:27:27Z",
       "githubArchived": false,
       "release": {
@@ -903,8 +903,8 @@
       "repo": "Mupceet/EssentialReader",
       "term": "legado-branch-moben",
       "note": "MD3 下游，墨水屏增强发行版：轻量单界面墨水屏模式 + MD3 完整模式双模式。",
-      "stars": 42,
-      "sourceUpdatedAt": "2026-12-15T08:28:11Z",
+      "stars": 43,
+      "sourceUpdatedAt": "2026-12-16T05:44:36Z",
       "githubArchived": false,
       "release": {
         "name": "Pre-release 3.26.17-beta.47",
@@ -946,7 +946,7 @@
       "tag": "m",
       "repo": "syq17496152/legado",
       "term": "legado-branch-m",
-      "stars": 29,
+      "stars": 30,
       "sourceUpdatedAt": "2026-12-08T14:58:18Z",
       "githubArchived": false,
       "release": {
@@ -1014,7 +1014,7 @@
       "repo": "damifan3/legadoPP",
       "term": "legado-branch-pp",
       "note": "阅读 Sigma 分支。",
-      "stars": 22,
+      "stars": 21,
       "sourceUpdatedAt": "2026-12-12T13:48:52Z",
       "githubArchived": false,
       "release": {
