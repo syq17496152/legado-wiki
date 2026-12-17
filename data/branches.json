@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T19:44:07.954Z",
+  "generatedAt": "2026-12-17T23:37:33.896Z",
   "branches": [
     {
       "id": "c",
@@ -85,7 +85,7 @@
       "tag": "md3",
       "repo": "HapeLee/legado-with-MD3",
       "term": "legado-branch-md3",
-      "stars": 7773,
+      "stars": 7774,
       "sourceUpdatedAt": "2026-12-14T16:00:29Z",
       "githubArchived": false,
       "release": {
@@ -204,7 +204,7 @@
       "tag": "beta",
       "repo": "LegadoTeam/legado",
       "term": "legado-branch-main",
-      "stars": 2262,
+      "stars": 2264,
       "sourceUpdatedAt": "2026-12-14T15:05:47Z",
       "githubArchived": false,
       "release": {
@@ -247,7 +247,7 @@
       "tag": "archive",
       "repo": "Rimchars/legado",
       "term": "legado-branch-archive",
-      "stars": 722,
+      "stars": 723,
       "sourceUpdatedAt": "2026-09-24T15:32:04Z",
       "githubArchived": false,
       "release": {
@@ -281,7 +281,7 @@
       "repo": "Suml-1/Legado_Max",
       "term": "legado-branch-max-sum",
       "note": "独立发版，目前 MAX 家族最活跃的版本。",
-      "stars": 477,
+      "stars": 478,
       "sourceUpdatedAt": "2026-12-12T11:39:59Z",
       "githubArchived": false,
       "release": {
