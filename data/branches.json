@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T07:15:57.480Z",
+  "generatedAt": "2026-12-17T14:22:38.001Z",
   "branches": [
     {
       "id": "c",
@@ -9,7 +9,7 @@
       "term": "legado-branch-c",
       "pinned": true,
       "note": "站长开发。",
-      "stars": 250,
+      "stars": 249,
       "sourceUpdatedAt": "2026-12-17T03:30:04Z",
       "githubArchived": false,
       "release": {
@@ -53,7 +53,7 @@
         "tag": "3.26.04271714"
       },
       "manualAbandoned": "上游仓库已删除，作者停止维护",
-      "stars": 47411,
+      "stars": 47414,
       "sourceUpdatedAt": "2026-05-27T08:41:54Z",
       "githubArchived": false,
       "release": {
@@ -85,7 +85,7 @@
       "tag": "md3",
       "repo": "HapeLee/legado-with-MD3",
       "term": "legado-branch-md3",
-      "stars": 7761,
+      "stars": 7768,
       "sourceUpdatedAt": "2026-12-14T16:00:29Z",
       "githubArchived": false,
       "release": {
@@ -176,7 +176,7 @@
       "tag": "harmony",
       "repo": "mgz0227/legado-Harmony",
       "term": "legado-branch-harmony",
-      "stars": 2283,
+      "stars": 2284,
       "sourceUpdatedAt": "2026-10-26T09:57:47Z",
       "githubArchived": false,
       "release": {
@@ -204,7 +204,7 @@
       "tag": "beta",
       "repo": "LegadoTeam/legado",
       "term": "legado-branch-main",
-      "stars": 2258,
+      "stars": 2259,
       "sourceUpdatedAt": "2026-12-14T15:05:47Z",
       "githubArchived": false,
       "release": {
@@ -247,7 +247,7 @@
       "tag": "archive",
       "repo": "Rimchars/legado",
       "term": "legado-branch-archive",
-      "stars": 721,
+      "stars": 722,
       "sourceUpdatedAt": "2026-09-24T15:32:04Z",
       "githubArchived": false,
       "release": {
@@ -354,7 +354,7 @@
       "tag": "shutiao",
       "repo": "huajideshutiao/legado",
       "term": "legado-branch-shutiao",
-      "stars": 394,
+      "stars": 396,
       "sourceUpdatedAt": "2026-12-11T11:21:36Z",
       "githubArchived": false,
       "release": {
@@ -415,7 +415,7 @@
       "tag": "ng",
       "repo": "joestar817/legado_NG",
       "term": "legado-branch-ng",
-      "stars": 284,
+      "stars": 285,
       "sourceUpdatedAt": "2026-12-16T13:22:48Z",
       "githubArchived": false,
       "release": {
@@ -497,7 +497,7 @@
       "repo": "yzfly/LightRead",
       "term": "legado-branch-lightread",
       "note": "独立多平台应用，开源本地优先电子书阅读器，发布 Linux / macOS / Windows / 安卓安装包。",
-      "stars": 216,
+      "stars": 217,
       "sourceUpdatedAt": "2026-12-12T19:44:36Z",
       "githubArchived": false,
       "release": {
@@ -604,7 +604,7 @@
       "repo": "ovo066/MoRead",
       "term": "legado-branch-moread",
       "note": "原生 Android 本地小说阅读器 + AI 伴读。",
-      "stars": 155,
+      "stars": 156,
       "sourceUpdatedAt": "2026-11-20T08:45:54Z",
       "githubArchived": false,
       "release": {
@@ -1133,12 +1133,12 @@
         "assets": [
           {
             "name": "阅读遥控-v1.9.5.rpk",
-            "size": null,
+            "size": 215466,
             "browserDownloadUrl": "https://gitee.com/lyj09x/legado/releases/download/%E9%98%85%E8%AF%BB_E-ink_3.26.121521/%E9%98%85%E8%AF%BB%E9%81%A5%E6%8E%A7-v1.9.5.rpk"
           },
           {
             "name": "阅读_E-ink_3.26.121521.apk",
-            "size": null,
+            "size": 8432458,
             "browserDownloadUrl": "https://gitee.com/lyj09x/legado/releases/download/%E9%98%85%E8%AF%BB_E-ink_3.26.121521/%E9%98%85%E8%AF%BB_E-ink_3.26.121521.apk"
           },
           {
