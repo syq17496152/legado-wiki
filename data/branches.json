@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T21:56:27.558Z",
+  "generatedAt": "2026-12-19T01:15:54.676Z",
   "branches": [
     {
       "id": "c",
@@ -53,7 +53,7 @@
         "tag": "3.26.04271714"
       },
       "manualAbandoned": "上游仓库已删除，作者停止维护",
-      "stars": 47415,
+      "stars": 47417,
       "sourceUpdatedAt": "2026-05-27T08:41:54Z",
       "githubArchived": false,
       "release": {
@@ -85,7 +85,7 @@
       "tag": "md3",
       "repo": "HapeLee/legado-with-MD3",
       "term": "legado-branch-md3",
-      "stars": 7795,
+      "stars": 7797,
       "sourceUpdatedAt": "2026-12-14T16:00:29Z",
       "githubArchived": false,
       "release": {
@@ -148,7 +148,7 @@
       "tag": "plus",
       "repo": "Luoyacheng/legado-E",
       "term": "legado-branch-sigma",
-      "stars": 3314,
+      "stars": 3315,
       "sourceUpdatedAt": "2026-08-01T05:19:41Z",
       "githubArchived": false,
       "release": {
@@ -204,7 +204,7 @@
       "tag": "beta",
       "repo": "LegadoTeam/legado",
       "term": "legado-branch-main",
-      "stars": 2273,
+      "stars": 2272,
       "sourceUpdatedAt": "2026-12-14T15:05:47Z",
       "githubArchived": false,
       "release": {
@@ -498,7 +498,7 @@
       "term": "legado-branch-lightread",
       "note": "独立多平台应用，开源本地优先电子书阅读器，发布 Linux / macOS / Windows / 安卓安装包。",
       "stars": 227,
-      "sourceUpdatedAt": "2026-12-18T14:56:37Z",
+      "sourceUpdatedAt": "2026-12-19T01:00:24Z",
       "githubArchived": false,
       "release": {
         "name": "v2.15.0",
@@ -903,7 +903,7 @@
       "repo": "Mupceet/EssentialReader",
       "term": "legado-branch-moben",
       "note": "MD3 下游，墨水屏增强发行版：轻量单界面墨水屏模式 + MD3 完整模式双模式。",
-      "stars": 43,
+      "stars": 44,
       "sourceUpdatedAt": "2026-12-18T13:40:37Z",
       "githubArchived": false,
       "release": {
